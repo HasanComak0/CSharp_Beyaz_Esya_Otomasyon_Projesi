@@ -1,0 +1,8 @@
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\bin\Debug\Beyaz Eşya Otomasyon.exe.config
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\bin\Debug\Beyaz Eşya Otomasyon.exe
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\bin\Debug\Beyaz Eşya Otomasyon.pdb
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\obj\Debug\Beyaz Eşya Otomasyon.csproj.AssemblyReference.cache
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\obj\Debug\Beyaz Eşya Otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\obj\Debug\Beyaz Eşya Otomasyon.exe
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\obj\Debug\Beyaz Eşya Otomasyon.pdb
+C:\Users\Hasan\source\repos\Beyaz Eşya Otomasyon\Beyaz Eşya Otomasyon\obj\Debug\Beyaz Eşya Otomasyon.exe.config
